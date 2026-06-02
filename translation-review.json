@@ -1,0 +1,158 @@
+[
+  {
+    "code": "10325",
+    "originalCode": "12209-L1N-XS-SYM",
+    "newCode": "10325",
+    "nameZh": "气门油封"
+  },
+  {
+    "code": "10693",
+    "originalCode": "5061B-B9A-XS-SYM",
+    "newCode": "10693",
+    "nameZh": "前右脚踏杆 单"
+  },
+  {
+    "code": "10810",
+    "originalCode": "13111-M4Q-XS-SYM",
+    "newCode": "10810",
+    "nameZh": "活塞销 15*43"
+  },
+  {
+    "code": "11742",
+    "originalCode": "12361-M9Q-FC-M",
+    "newCode": "11742",
+    "nameZh": "放油螺帽(机油盖)中"
+  },
+  {
+    "code": "12039",
+    "originalCode": "14401-M92-XS-SYM",
+    "newCode": "12039",
+    "nameZh": "凸轮轴链条/时规链2*3*94"
+  },
+  {
+    "code": "13562",
+    "originalCode": "31600-M56-PT",
+    "newCode": "13562",
+    "nameZh": "整流器（硅）"
+  },
+  {
+    "code": "13563",
+    "originalCode": "31600-M56-XS-SYM",
+    "newCode": "13563",
+    "nameZh": "整流器（硅）-3L-3"
+  },
+  {
+    "code": "14226",
+    "originalCode": "37880-HLK-PT",
+    "newCode": "14226",
+    "nameZh": "水温感应器"
+  },
+  {
+    "code": "14228",
+    "originalCode": "3789A-XJE-XS-SYM",
+    "newCode": "14228",
+    "nameZh": "含氧感应器"
+  },
+  {
+    "code": "14509",
+    "originalCode": "43121-BAA-XS-SYM",
+    "newCode": "14509",
+    "nameZh": "后刹车圆盘"
+  },
+  {
+    "code": "14706",
+    "originalCode": "44870-L4C-XS-SYM",
+    "newCode": "14706",
+    "nameZh": "ABS速度感应器"
+  },
+  {
+    "code": "15168",
+    "originalCode": "5061C-B9A-XS-SYM",
+    "newCode": "15168",
+    "nameZh": "前左脚踏杆 单"
+  },
+  {
+    "code": "15341",
+    "originalCode": "53104-N5G-XS-SYM",
+    "newCode": "15341",
+    "nameZh": "方向把手配重块"
+  },
+  {
+    "code": "16422",
+    "originalCode": "90105-KR3-FC",
+    "newCode": "16422",
+    "nameZh": "刹车碟螺丝/短"
+  },
+  {
+    "code": "16502",
+    "originalCode": "91205-KF0-XS-SYM",
+    "newCode": "16502",
+    "nameZh": "水泵油封12*20*5"
+  },
+  {
+    "code": "16523",
+    "originalCode": "95801-08045-FC",
+    "newCode": "16523",
+    "nameZh": "六角缘面螺旋栓8*45"
+  },
+  {
+    "code": "16525",
+    "originalCode": "96001-06022-PT",
+    "newCode": "16525",
+    "nameZh": "排气管垫圈+螺丝"
+  },
+  {
+    "code": "16531",
+    "originalCode": "96100-60010-FC",
+    "newCode": "16531",
+    "nameZh": "轴承6001"
+  },
+  {
+    "code": "16533",
+    "originalCode": "96100-60030-FC",
+    "newCode": "16533",
+    "nameZh": "轴承6003"
+  },
+  {
+    "code": "16684",
+    "originalCode": "35270-Z7C-PT",
+    "newCode": "16684",
+    "nameZh": "侧脚架开关"
+  },
+  {
+    "code": "16863",
+    "originalCode": "44870-L4C-PT",
+    "newCode": "16863",
+    "nameZh": "ABS速度感应器"
+  },
+  {
+    "code": "17152",
+    "originalCode": "31200-NHA-PT",
+    "newCode": "17152",
+    "nameZh": "起动马达"
+  },
+  {
+    "code": "17153",
+    "originalCode": "14100-VF3-PTB",
+    "newCode": "17153",
+    "nameZh": "凸轮轴"
+  },
+  {
+    "code": "17154",
+    "originalCode": "14100-VF3-PTA",
+    "newCode": "17154",
+    "nameZh": "凸轮轴"
+  },
+  {
+    "code": "17155",
+    "originalCode": "1443A-VF3-PT",
+    "newCode": "17155",
+    "nameZh": "摇臂"
+  },
+  {
+    "code": "17157",
+    "originalCode": "428HO-134L-PT",
+    "newCode": "17157",
+    "nameZh": "大链条134L"
+  }
+]
